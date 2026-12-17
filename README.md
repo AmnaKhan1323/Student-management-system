@@ -1,3 +1,17 @@
+# Student management system
+
+A student management system built with Python for managing student records.
+
+## Run locally
+
+Run `pip install -r requirements.txt`, then `python App.py`.
+
+## Author
+
+Built by [Amna Khan](https://github.com/AmnaKhan1323) — [Portfolio](https://amnakhan1323.github.io/Portfolio/) · [LinkedIn](https://linkedin.com/in/amna-khan-38843b204)
+
+---
+
 # 🎓 Student Management System
 
 A Python desktop application for managing student records — supporting core CRUD operations for student data with a simple graphical interface.
